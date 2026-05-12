@@ -9,10 +9,13 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "allure-commandline": "^2.40.0",
+    "allure-playwright": "^3.8.0",
     "playwright": "^1.58.2"
   },
   "devDependencies": {
     "@playwright/test": "^1.58.2",
-    "@types/node": "^25.5.0"
+    "@types/node": "^25.5.0",
+    "allure-playwright": "^3.8.0"
   }
 }
