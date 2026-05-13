@@ -1,46 +1,46 @@
-import {test , expect } from '@playwright/test' 
+// import {test , expect } from '@playwright/test' 
 
 
-test.beforeEach(async () => {
+// test.beforeEach(async () => {
 
-   await console.log('before each');
-})
+//    await console.log('before each');
+// })
 
-test.afterEach(async () => {
-    console.log('after each');    
-})
+// test.afterEach(async () => {
+//     console.log('after each');    
+// })
 
-test.beforeAll(async () =>{
-    await console.log('before all');
-})
+// test.beforeAll(async () =>{
+//     await console.log('before all');
+// })
 
-test.afterAll(async () => {
-    await console.log('after all');
-})
-test.describe('@smoke', () => {
+// test.afterAll(async () => {
+//     await console.log('after all');
+// })
+// test.describe('@smoke', () => {
 
-    test('my first test', async ({page}) =>{
+//     test('my first test', async ({page}) =>{
 
-   await console.log('my first test case');
-});
+//    await console.log('my first test case');
+// });
 
-test('my second test', async ({page}) =>{
+// test('my second test', async ({page}) =>{
 
-    await console.log('my second test case');
-});
+//     await console.log('my second test case');
+// });
 
-})
+// })
 
-test.describe('@regression', () => { 
+// test.describe('@regression', () => { 
 
-test('my third test', async ({page}) =>{  
+// test('my third test', async ({page}) =>{  
 
   
-    await console.log('my third test case');
-})
+//     await console.log('my third test case');
+// })
 
-test('my fourth test', async ({page}) =>{
+// test('my fourth test', async ({page}) =>{
 
-    await console.log('my fourth test case');
-})
-});
+//     await console.log('my fourth test case');
+// })
+// });
